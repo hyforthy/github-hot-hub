@@ -7,6 +7,14 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: schedule-update
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -17,26 +25,25 @@ jobs:
     steps:
       # 克隆仓库
       - name: Clone repo
-        uses: actions/checkout@v2
+        uses: actions/checkout@v5
 
-      # 配置python环境
+      # 配置 Python 环境
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.8"
+          python-version: "3.12"
 
-      # 安装python依赖
+      # 安装 Python 依赖
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      # 配置git
+      # 配置 Git
       - name: Config git
         run: |
-          git config --local user.email "ations@github.com"
-          git config --local user.name "github"
-          git remote set-url origin "https://${{ github.actor }}:${{ github.token }}@github.com/${{ github.repository }}"
+          git config --local user.email "actions@github.com"
+          git config --local user.name "github-actions"
           git pull --rebase
 
       # 运行
@@ -47,5 +54,9 @@ jobs:
       - name: Update repo
         run: |
           git add .
-          git commit -m "auto update"
-          git push -u origin main
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "auto update"
+            git push origin main
+          fi
