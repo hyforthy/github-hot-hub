@@ -27,24 +27,23 @@ jobs:
       - name: Clone repo
         uses: actions/checkout@v5
 
-      # 配置 Python 环境
+      # 配置 Python 环境并启用依赖缓存
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
 
       # 安装 Python 依赖
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+        run: python -m pip install -r requirements.txt
 
       # 配置 Git
       - name: Config git
         run: |
           git config --local user.email "actions@github.com"
           git config --local user.name "github-actions"
-          git pull --rebase
 
       # 运行
       - name: Run python
@@ -58,5 +57,6 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "auto update"
+            git pull --rebase
             git push origin main
           fi
