@@ -10,21 +10,21 @@
 - [抖音热榜](https://github.com/snaildev/douyin-hot-hub)
 - [v2ex热榜](https://github.com/snaildev/v2ex-hot-hub)
 
-`更新时间：2026-11-30 14:32:39 +0800`
+`更新时间：2026-11-30 14:36:31 +0800`
 
 ## 今日热门仓库
 
 1. [elementalsouls / Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
     - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    - language: **Python** &nbsp;&nbsp; stars: **28,980** &nbsp;&nbsp; folks: **2,970**  &nbsp;&nbsp; `1,221 stars today`
+    - language: **Python** &nbsp;&nbsp; stars: **28,985** &nbsp;&nbsp; folks: **2,966**  &nbsp;&nbsp; `1,221 stars today`
 
 1. [obra / superpowers](https://github.com/obra/superpowers)
     - An agentic skills framework & software development methodology that works.
-    - language: **Shell** &nbsp;&nbsp; stars: **330,087** &nbsp;&nbsp; folks: **29,412**  &nbsp;&nbsp; `826 stars today`
+    - language: **Shell** &nbsp;&nbsp; stars: **330,091** &nbsp;&nbsp; folks: **29,412**  &nbsp;&nbsp; `826 stars today`
 
 1. [HKUDS / CLI-Anything](https://github.com/HKUDS/CLI-Anything)
     - "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-    - language: **Python** &nbsp;&nbsp; stars: **68,387** &nbsp;&nbsp; folks: **6,353**  &nbsp;&nbsp; `622 stars today`
+    - language: **Python** &nbsp;&nbsp; stars: **68,390** &nbsp;&nbsp; folks: **6,353**  &nbsp;&nbsp; `622 stars today`
 
 1. [jingyaogong / minimind](https://github.com/jingyaogong/minimind)
     - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
@@ -32,11 +32,11 @@
 
 1. [cursor / plugins](https://github.com/cursor/plugins)
     - Cursor plugin specification and official plugins
-    - language: **TypeScript** &nbsp;&nbsp; stars: **20,445** &nbsp;&nbsp; folks: **2,389**  &nbsp;&nbsp; `175 stars today`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **20,446** &nbsp;&nbsp; folks: **2,389**  &nbsp;&nbsp; `175 stars today`
 
 1. [firecrawl / firecrawl](https://github.com/firecrawl/firecrawl)
     - Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **213,161** &nbsp;&nbsp; folks: **11,326**  &nbsp;&nbsp; `655 stars today`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **213,162** &nbsp;&nbsp; folks: **11,326**  &nbsp;&nbsp; `655 stars today`
 
 1. [nginx / nginx](https://github.com/nginx/nginx)
     - The official NGINX Open Source repository.
@@ -48,7 +48,7 @@
 
 1. [cathrynlavery / diagram-design](https://github.com/cathrynlavery/diagram-design)
     - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-    - language: **HTML** &nbsp;&nbsp; stars: **75,678** &nbsp;&nbsp; folks: **5,205**  &nbsp;&nbsp; `530 stars today`
+    - language: **HTML** &nbsp;&nbsp; stars: **75,681** &nbsp;&nbsp; folks: **5,205**  &nbsp;&nbsp; `530 stars today`
 
 1. [mvanhorn / last30days-skill](https://github.com/mvanhorn/last30days-skill)
     - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
@@ -64,7 +64,7 @@
 
 1. [Tracer-Cloud / opensre](https://github.com/Tracer-Cloud/opensre)
     - The open-source agent for CI/CD reliability.
-    - language: **Python** &nbsp;&nbsp; stars: **16,789** &nbsp;&nbsp; folks: **2,276**  &nbsp;&nbsp; `309 stars today`
+    - language: **Python** &nbsp;&nbsp; stars: **16,790** &nbsp;&nbsp; folks: **2,276**  &nbsp;&nbsp; `309 stars today`
 
 1. [toeverything / AFFiNE](https://github.com/toeverything/AFFiNE)
     - There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
@@ -72,18 +72,18 @@
 
 1. [XiaoYouChR / Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
     - The only downloader you need. 下载器的集大成者。
-    - language: **Python** &nbsp;&nbsp; stars: **21,374** &nbsp;&nbsp; folks: **1,444**  &nbsp;&nbsp; `614 stars today`
+    - language: **Python** &nbsp;&nbsp; stars: **21,376** &nbsp;&nbsp; folks: **1,444**  &nbsp;&nbsp; `614 stars today`
 
 1. [zhouxiaoka / autoclip](https://github.com/zhouxiaoka/autoclip)
     - AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-    - language: **Python** &nbsp;&nbsp; stars: **18,889** &nbsp;&nbsp; folks: **2,697**  &nbsp;&nbsp; `557 stars today`
+    - language: **Python** &nbsp;&nbsp; stars: **18,891** &nbsp;&nbsp; folks: **2,698**  &nbsp;&nbsp; `557 stars today`
 
 
 ## 近一周热门仓库
 
 1. [backnotprop / plannotator](https://github.com/backnotprop/plannotator)
     - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **15,735** &nbsp;&nbsp; folks: **1,450**  &nbsp;&nbsp; `1,370 stars this week`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **15,736** &nbsp;&nbsp; folks: **1,450**  &nbsp;&nbsp; `1,370 stars this week`
 
 1. [google-labs-code / stitch-skills](https://github.com/google-labs-code/stitch-skills)
     - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
@@ -91,7 +91,7 @@
 
 1. [GoogleChrome / modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
     - Keep your coding agent up to date with the latest web best practices
-    - language: **TypeScript** &nbsp;&nbsp; stars: **11,816** &nbsp;&nbsp; folks: **825**  &nbsp;&nbsp; `1,662 stars this week`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **11,817** &nbsp;&nbsp; folks: **825**  &nbsp;&nbsp; `1,662 stars this week`
 
 1. [n8n-io / nod](https://github.com/n8n-io/nod)
     - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
@@ -99,7 +99,7 @@
 
 1. [alibaba / open-code-review](https://github.com/alibaba/open-code-review)
     - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-    - language: **Go** &nbsp;&nbsp; stars: **57,315** &nbsp;&nbsp; folks: **4,674**  &nbsp;&nbsp; `1,958 stars this week`
+    - language: **Go** &nbsp;&nbsp; stars: **57,316** &nbsp;&nbsp; folks: **4,674**  &nbsp;&nbsp; `1,958 stars this week`
 
 1. [mvanhorn / last30days-skill](https://github.com/mvanhorn/last30days-skill)
     - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
@@ -123,7 +123,7 @@
 
 1. [pookjw / HermesEnabler](https://github.com/pookjw/HermesEnabler)
     - Enable Hermès Watch Faces on any Apple Watch devices
-    - language: **Objective-C** &nbsp;&nbsp; stars: **2,654** &nbsp;&nbsp; folks: **213**  &nbsp;&nbsp; `251 stars this week`
+    - language: **Objective-C** &nbsp;&nbsp; stars: **2,654** &nbsp;&nbsp; folks: **214**  &nbsp;&nbsp; `251 stars this week`
 
 1. [we-promise / sure](https://github.com/we-promise/sure)
     - The personal finance app for everyone (by everyone)
@@ -131,22 +131,22 @@
 
 1. [obsidianmd / obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
     - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-    - language: **Shell** &nbsp;&nbsp; stars: **55,121** &nbsp;&nbsp; folks: **3,920**  &nbsp;&nbsp; `1,465 stars this week`
+    - language: **Shell** &nbsp;&nbsp; stars: **55,122** &nbsp;&nbsp; folks: **3,920**  &nbsp;&nbsp; `1,465 stars this week`
 
 1. [dream-num / univer](https://github.com/dream-num/univer)
     - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **32,178** &nbsp;&nbsp; folks: **2,864**  &nbsp;&nbsp; `1,068 stars this week`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **32,179** &nbsp;&nbsp; folks: **2,864**  &nbsp;&nbsp; `1,068 stars this week`
 
 1. [kajisho5 / ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
     - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    - language: **Python** &nbsp;&nbsp; stars: **12,761** &nbsp;&nbsp; folks: **1,038**  &nbsp;&nbsp; `3,016 stars this week`
+    - language: **Python** &nbsp;&nbsp; stars: **12,762** &nbsp;&nbsp; folks: **1,038**  &nbsp;&nbsp; `3,016 stars this week`
 
 
 ## 近一月热门仓库
 
 1. [Nutlope / hallmark](https://github.com/Nutlope/hallmark)
     - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-    - language: **CSS** &nbsp;&nbsp; stars: **63,146** &nbsp;&nbsp; folks: **3,501**  &nbsp;&nbsp; `21,544 stars this month`
+    - language: **CSS** &nbsp;&nbsp; stars: **63,147** &nbsp;&nbsp; folks: **3,501**  &nbsp;&nbsp; `21,544 stars this month`
 
 1. [cloudflare / security-audit-skill](https://github.com/cloudflare/security-audit-skill)
     - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
@@ -154,11 +154,11 @@
 
 1. [milind-soni / OpenMausBot](https://github.com/milind-soni/OpenMausBot)
     - Open-source Grok Bot alternative with a virtual machine that bots can use
-    - language: **TypeScript** &nbsp;&nbsp; stars: **29,160** &nbsp;&nbsp; folks: **4,144**  &nbsp;&nbsp; `22,104 stars this month`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **29,162** &nbsp;&nbsp; folks: **4,144**  &nbsp;&nbsp; `22,104 stars this month`
 
 1. [pingdotgg / t3code](https://github.com/pingdotgg/t3code)
     - The best way to control Claude Code, Codex and more from any computer or phone
-    - language: **TypeScript** &nbsp;&nbsp; stars: **84,235** &nbsp;&nbsp; folks: **14,761**  &nbsp;&nbsp; `52,556 stars this month`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **84,237** &nbsp;&nbsp; folks: **14,762**  &nbsp;&nbsp; `52,556 stars this month`
 
 1. [anthropics / skills](https://github.com/anthropics/skills)
     - Public repository for Agent Skills
@@ -174,23 +174,23 @@
 
 1. [backnotprop / plannotator](https://github.com/backnotprop/plannotator)
     - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **15,735** &nbsp;&nbsp; folks: **1,450**  &nbsp;&nbsp; `5,980 stars this month`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **15,736** &nbsp;&nbsp; folks: **1,450**  &nbsp;&nbsp; `5,980 stars this month`
 
 1. [Ebony-Vinyl / dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
     - 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
-    - language: **JavaScript** &nbsp;&nbsp; stars: **90,888** &nbsp;&nbsp; folks: **2,581**  &nbsp;&nbsp; `43,076 stars this month`
+    - language: **JavaScript** &nbsp;&nbsp; stars: **90,889** &nbsp;&nbsp; folks: **2,581**  &nbsp;&nbsp; `43,076 stars this month`
 
 1. [HKUDS / DeepTutor](https://github.com/HKUDS/DeepTutor)
     - DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
-    - language: **Python** &nbsp;&nbsp; stars: **64,373** &nbsp;&nbsp; folks: **7,761**  &nbsp;&nbsp; `15,346 stars this month`
+    - language: **Python** &nbsp;&nbsp; stars: **64,375** &nbsp;&nbsp; folks: **7,761**  &nbsp;&nbsp; `15,346 stars this month`
 
 1. [yetone / magpie](https://github.com/yetone/magpie)
     - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-    - language: **Go** &nbsp;&nbsp; stars: **43,399** &nbsp;&nbsp; folks: **3,989**  &nbsp;&nbsp; `18,389 stars this month`
+    - language: **Go** &nbsp;&nbsp; stars: **43,401** &nbsp;&nbsp; folks: **3,989**  &nbsp;&nbsp; `18,389 stars this month`
 
 1. [pbakaus / impeccable](https://github.com/pbakaus/impeccable)
     - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-    - language: **Rust** &nbsp;&nbsp; stars: **119,112** &nbsp;&nbsp; folks: **7,138**  &nbsp;&nbsp; `24,980 stars this month`
+    - language: **Rust** &nbsp;&nbsp; stars: **119,113** &nbsp;&nbsp; folks: **7,138**  &nbsp;&nbsp; `24,980 stars this month`
 
 1. [sherlock-project / sherlock](https://github.com/sherlock-project/sherlock)
     - Hunt down social media accounts by username across social networks
@@ -206,15 +206,15 @@
 
 1. [heygen-com / hyperframes](https://github.com/heygen-com/hyperframes)
     - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **92,886** &nbsp;&nbsp; folks: **8,684**  &nbsp;&nbsp; `17,617 stars this month`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **92,888** &nbsp;&nbsp; folks: **8,684**  &nbsp;&nbsp; `17,617 stars this month`
 
 1. [elementalsouls / Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
     - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    - language: **Python** &nbsp;&nbsp; stars: **28,980** &nbsp;&nbsp; folks: **2,970**  &nbsp;&nbsp; `22,883 stars this month`
+    - language: **Python** &nbsp;&nbsp; stars: **28,985** &nbsp;&nbsp; folks: **2,966**  &nbsp;&nbsp; `22,883 stars this month`
 
 1. [kajisho5 / ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
     - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    - language: **Python** &nbsp;&nbsp; stars: **12,761** &nbsp;&nbsp; folks: **1,038**  &nbsp;&nbsp; `8,756 stars this month`
+    - language: **Python** &nbsp;&nbsp; stars: **12,762** &nbsp;&nbsp; folks: **1,038**  &nbsp;&nbsp; `8,756 stars this month`
 
 1. [vercel-labs / agent-browser](https://github.com/vercel-labs/agent-browser)
     - Browser automation CLI for AI agents
