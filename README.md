@@ -225,6 +225,8 @@
 
 [archives](archives)
 
+归档按 `archives/年/月/YYYY-MM-DD.md` 分层保存，例如 `archives/2026/11/2026-11-30.md`。每个日文件包含当次抓取的日、周、月热门仓库，同一天每小时更新覆盖，保留当天最后一次生成的数据。首页始终展示最新的日、周、月仓库趋势。
+
 ## License
 
 See the [LICENSE](LICENSE) file for license rights and limitations (MIT).

@@ -91,8 +91,9 @@ def handleReadme(md):
 
 def handleArchiveMd(md):
     logger.debug('archive md:%s', md)
-    name = '{}.md'.format(util.current_date())
-    file = os.path.join('archives', name)
+    date = util.current_date()
+    name = '{}.md'.format(date)
+    file = os.path.join('archives', date[:4], date[5:7], name)
     util.write_text(file, md)
 
 
