@@ -3,7 +3,8 @@ name: schedule-update
 on:
   schedule:
     # 每小时执行
-    - cron: "47 * * * *"
+    - cron: "23 3,5,21,23 * * *"
+      timezone: Asia/Shanghai
   push:
     branches:
       - main
