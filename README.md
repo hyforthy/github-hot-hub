@@ -10,199 +10,199 @@
 - [抖音热榜](https://github.com/snaildev/douyin-hot-hub)
 - [v2ex热榜](https://github.com/snaildev/v2ex-hot-hub)
 
-`更新时间：2026-12-21 06:36:28 +0800`
+`更新时间：2026-12-22 05:44:55 +0800`
 
 ## 今日热门仓库
 
-1. [google / GNM](https://github.com/google/GNM)
-    - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-    - language: **Python** &nbsp;&nbsp; stars: **4,109** &nbsp;&nbsp; folks: **381**  &nbsp;&nbsp; `1,241 stars today`
-
-1. [HiveForensics-AI / knolo-core](https://github.com/HiveForensics-AI/knolo-core)
-    - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-    - language: **JavaScript** &nbsp;&nbsp; stars: **767** &nbsp;&nbsp; folks: **311**  &nbsp;&nbsp; `326 stars today`
-
 1. [Leonxlnx / cinetic](https://github.com/Leonxlnx/cinetic)
     - Cinematic launch films and motion design from code, directed by your coding agent.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **6,746** &nbsp;&nbsp; folks: **450**  &nbsp;&nbsp; `1,368 stars today`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **8,666** &nbsp;&nbsp; folks: **562**  &nbsp;&nbsp; `1,919 stars today`
 
-1. [ag-ui-protocol / ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-    - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **23,308** &nbsp;&nbsp; folks: **2,062**  &nbsp;&nbsp; `91 stars today`
-
-1. [1jehuang / jcode](https://github.com/1jehuang/jcode)
-    - High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-    - language: **Rust** &nbsp;&nbsp; stars: **23,025** &nbsp;&nbsp; folks: **2,725**  &nbsp;&nbsp; `180 stars today`
-
-1. [antirez / ds4](https://github.com/antirez/ds4)
-    - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-    - language: **C** &nbsp;&nbsp; stars: **25,035** &nbsp;&nbsp; folks: **2,458**  &nbsp;&nbsp; `202 stars today`
-
-1. [sickn33 / agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-    - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-    - language: **Python** &nbsp;&nbsp; stars: **52,718** &nbsp;&nbsp; folks: **7,644**  &nbsp;&nbsp; `613 stars today`
-
-1. [google-research / harness2](https://github.com/google-research/harness2)
-    - 无
-    - language: **Python** &nbsp;&nbsp; stars: **30,854** &nbsp;&nbsp; folks: **3,074**  &nbsp;&nbsp; `357 stars today`
-
-1. [SnailSploit / Claude-Red](https://github.com/SnailSploit/Claude-Red)
-    - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
-    - language: **Python** &nbsp;&nbsp; stars: **12,919** &nbsp;&nbsp; folks: **1,840**  &nbsp;&nbsp; `191 stars today`
-
-1. [fastrepl / anarlog](https://github.com/fastrepl/anarlog)
-    - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-    - language: **Rust** &nbsp;&nbsp; stars: **11,709** &nbsp;&nbsp; folks: **934**  &nbsp;&nbsp; `532 stars today`
-
-1. [immich-app / immich](https://github.com/immich-app/immich)
-    - High performance self-hosted photo and video management solution.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **122,917** &nbsp;&nbsp; folks: **7,979**  &nbsp;&nbsp; `684 stars today`
+1. [google / GNM](https://github.com/google/GNM)
+    - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+    - language: **Python** &nbsp;&nbsp; stars: **6,428** &nbsp;&nbsp; folks: **571**  &nbsp;&nbsp; `1,826 stars today`
 
 1. [openhackai / OpenHack](https://github.com/openhackai/OpenHack)
     - The #1 Open Source Pentest Harness
-    - language: **TypeScript** &nbsp;&nbsp; stars: **2,857** &nbsp;&nbsp; folks: **532**  &nbsp;&nbsp; `512 stars today`
-
-1. [ZigZagBoi1 / V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)
-    - Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
-    - language: **Assembly** &nbsp;&nbsp; stars: **916** &nbsp;&nbsp; folks: **177**  &nbsp;&nbsp; `42 stars today`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **3,965** &nbsp;&nbsp; folks: **654**  &nbsp;&nbsp; `1,189 stars today`
 
 1. [debpalash / VoiceStudio](https://github.com/debpalash/VoiceStudio)
     - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-    - language: **Python** &nbsp;&nbsp; stars: **131,377** &nbsp;&nbsp; folks: **14,805**  &nbsp;&nbsp; `656 stars today`
+    - language: **Python** &nbsp;&nbsp; stars: **133,002** &nbsp;&nbsp; folks: **14,954**  &nbsp;&nbsp; `1,738 stars today`
+
+1. [fastrepl / anarlog](https://github.com/fastrepl/anarlog)
+    - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+    - language: **Rust** &nbsp;&nbsp; stars: **12,459** &nbsp;&nbsp; folks: **967**  &nbsp;&nbsp; `791 stars today`
+
+1. [HKUDS / Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+    - "Vibe-Trading: Your Personal Trading Agent"
+    - language: **Python** &nbsp;&nbsp; stars: **41,632** &nbsp;&nbsp; folks: **6,698**  &nbsp;&nbsp; `302 stars today`
+
+1. [NVIDIA / garak](https://github.com/NVIDIA/garak)
+    - the LLM vulnerability scanner
+    - language: **Python** &nbsp;&nbsp; stars: **11,795** &nbsp;&nbsp; folks: **1,815**  &nbsp;&nbsp; `647 stars today`
+
+1. [scenario-labs / skills](https://github.com/scenario-labs/skills)
+    - Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+    - language: **Python** &nbsp;&nbsp; stars: **5,609** &nbsp;&nbsp; folks: **539**  &nbsp;&nbsp; `102 stars today`
+
+1. [affaan-m / ECC](https://github.com/affaan-m/ECC)
+    - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+    - language: **JavaScript** &nbsp;&nbsp; stars: **326,247** &nbsp;&nbsp; folks: **47,648**  &nbsp;&nbsp; `605 stars today`
+
+1. [1jehuang / jcode](https://github.com/1jehuang/jcode)
+    - High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+    - language: **Rust** &nbsp;&nbsp; stars: **23,400** &nbsp;&nbsp; folks: **2,755**  &nbsp;&nbsp; `454 stars today`
+
+1. [HuskerMinion / techo5](https://github.com/HuskerMinion/techo5)
+    - Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
+    - language: **Go** &nbsp;&nbsp; stars: **1,680** &nbsp;&nbsp; folks: **225**  &nbsp;&nbsp; `158 stars today`
+
+1. [HiveForensics-AI / knolo-core](https://github.com/HiveForensics-AI/knolo-core)
+    - The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+    - language: **JavaScript** &nbsp;&nbsp; stars: **1,156** &nbsp;&nbsp; folks: **364**  &nbsp;&nbsp; `471 stars today`
+
+1. [deepseek-ai / 3FS](https://github.com/deepseek-ai/3FS)
+    - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+    - language: **C++** &nbsp;&nbsp; stars: **11,550** &nbsp;&nbsp; folks: **1,265**  &nbsp;&nbsp; `482 stars today`
+
+1. [ZhuLinsen / daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
+    - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+    - language: **Python** &nbsp;&nbsp; stars: **78,088** &nbsp;&nbsp; folks: **60,254**  &nbsp;&nbsp; `110 stars today`
+
+1. [MengTo / Skills](https://github.com/MengTo/Skills)
+    - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+    - language: **HTML** &nbsp;&nbsp; stars: **12,294** &nbsp;&nbsp; folks: **1,351**  &nbsp;&nbsp; `550 stars today`
 
 
 ## 近一周热门仓库
 
 1. [BitterSecurity / Decepticon](https://github.com/BitterSecurity/Decepticon)
     - Autonomous Hacking Agent for Red Team
-    - language: **Python** &nbsp;&nbsp; stars: **21,056** &nbsp;&nbsp; folks: **3,540**  &nbsp;&nbsp; `9,188 stars this week`
-
-1. [openai / plugins](https://github.com/openai/plugins)
-    - OpenAI Plugins
-    - language: **JavaScript** &nbsp;&nbsp; stars: **12,431** &nbsp;&nbsp; folks: **1,458**  &nbsp;&nbsp; `3,634 stars this week`
-
-1. [shanraisshan / claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-    - from vibe coding to agentic engineering - practice makes claude perfect
-    - language: **HTML** &nbsp;&nbsp; stars: **74,410** &nbsp;&nbsp; folks: **7,207**  &nbsp;&nbsp; `4,166 stars this week`
-
-1. [twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
-    - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-    - language: **TypeScript** &nbsp;&nbsp; stars: **20,983** &nbsp;&nbsp; folks: **2,112**  &nbsp;&nbsp; `11,441 stars this week`
-
-1. [Ray-lea / Argus](https://github.com/Ray-lea/Argus)
-    - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-    - language: **Rust** &nbsp;&nbsp; stars: **29,050** &nbsp;&nbsp; folks: **967**  &nbsp;&nbsp; `11,610 stars this week`
+    - language: **Python** &nbsp;&nbsp; stars: **21,773** &nbsp;&nbsp; folks: **3,653**  &nbsp;&nbsp; `9,491 stars this week`
 
 1. [Leonxlnx / cinetic](https://github.com/Leonxlnx/cinetic)
     - Cinematic launch films and motion design from code, directed by your coding agent.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **6,746** &nbsp;&nbsp; folks: **450**  &nbsp;&nbsp; `3,162 stars this week`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **8,666** &nbsp;&nbsp; folks: **562**  &nbsp;&nbsp; `4,287 stars this week`
 
-1. [mksglu / context-mode](https://github.com/mksglu/context-mode)
-    - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-    - language: **JavaScript** &nbsp;&nbsp; stars: **43,208** &nbsp;&nbsp; folks: **2,843**  &nbsp;&nbsp; `5,515 stars this week`
+1. [openai / plugins](https://github.com/openai/plugins)
+    - OpenAI Plugins
+    - language: **JavaScript** &nbsp;&nbsp; stars: **12,609** &nbsp;&nbsp; folks: **1,476**  &nbsp;&nbsp; `3,746 stars this week`
 
-1. [abhinavxd / libredesk](https://github.com/abhinavxd/libredesk)
-    - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
-    - language: **Go** &nbsp;&nbsp; stars: **5,574** &nbsp;&nbsp; folks: **518**  &nbsp;&nbsp; `1,794 stars this week`
+1. [shanraisshan / claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+    - from vibe coding to agentic engineering - practice makes claude perfect
+    - language: **HTML** &nbsp;&nbsp; stars: **74,807** &nbsp;&nbsp; folks: **7,241**  &nbsp;&nbsp; `4,495 stars this week`
+
+1. [twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+    - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+    - language: **TypeScript** &nbsp;&nbsp; stars: **23,542** &nbsp;&nbsp; folks: **2,313**  &nbsp;&nbsp; `10,070 stars this week`
+
+1. [Ray-lea / Argus](https://github.com/Ray-lea/Argus)
+    - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+    - language: **Rust** &nbsp;&nbsp; stars: **30,894** &nbsp;&nbsp; folks: **1,026**  &nbsp;&nbsp; `11,319 stars this week`
 
 1. [google-gemini / gemini-skills](https://github.com/google-gemini/gemini-skills)
     - Skills for the Gemini API, SDK and model/agent interactions
-    - language: **Python** &nbsp;&nbsp; stars: **7,429** &nbsp;&nbsp; folks: **737**  &nbsp;&nbsp; `1,508 stars this week`
+    - language: **Python** &nbsp;&nbsp; stars: **7,595** &nbsp;&nbsp; folks: **751**  &nbsp;&nbsp; `2,090 stars this week`
 
-1. [magnitudedev / magnitude](https://github.com/magnitudedev/magnitude)
-    - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-    - language: **Rust** &nbsp;&nbsp; stars: **23,360** &nbsp;&nbsp; folks: **1,964**  &nbsp;&nbsp; `4,755 stars this week`
-
-1. [NousResearch / hermes-agent](https://github.com/NousResearch/hermes-agent)
-    - The agent that grows with you
-    - language: **Python** &nbsp;&nbsp; stars: **274,860** &nbsp;&nbsp; folks: **62,830**  &nbsp;&nbsp; `3,944 stars this week`
-
-1. [langbot-app / LangBot](https://github.com/langbot-app/LangBot)
-    - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-    - language: **Python** &nbsp;&nbsp; stars: **26,297** &nbsp;&nbsp; folks: **2,457**  &nbsp;&nbsp; `2,531 stars this week`
-
-1. [shiyu-coder / Kronos](https://github.com/shiyu-coder/Kronos)
-    - Kronos: A Foundation Model for the Language of Financial Markets
-    - language: **Python** &nbsp;&nbsp; stars: **50,387** &nbsp;&nbsp; folks: **8,269**  &nbsp;&nbsp; `1,443 stars this week`
+1. [deepseek-ai / 3FS](https://github.com/deepseek-ai/3FS)
+    - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+    - language: **C++** &nbsp;&nbsp; stars: **11,550** &nbsp;&nbsp; folks: **1,265**  &nbsp;&nbsp; `419 stars this week`
 
 1. [mattpocock / skills](https://github.com/mattpocock/skills)
     - Skills for Real Engineers. Straight from my .agents directory.
-    - language: **Shell** &nbsp;&nbsp; stars: **353,793** &nbsp;&nbsp; folks: **29,980**  &nbsp;&nbsp; `7,742 stars this week`
+    - language: **Shell** &nbsp;&nbsp; stars: **354,579** &nbsp;&nbsp; folks: **30,018**  &nbsp;&nbsp; `7,773 stars this week`
 
-1. [stablyai / orca](https://github.com/stablyai/orca)
-    - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **198,741** &nbsp;&nbsp; folks: **12,864**  &nbsp;&nbsp; `19,157 stars this week`
+1. [magnitudedev / magnitude](https://github.com/magnitudedev/magnitude)
+    - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+    - language: **Rust** &nbsp;&nbsp; stars: **23,828** &nbsp;&nbsp; folks: **2,001**  &nbsp;&nbsp; `4,510 stars this week`
+
+1. [NousResearch / hermes-agent](https://github.com/NousResearch/hermes-agent)
+    - The agent that grows with you
+    - language: **Python** &nbsp;&nbsp; stars: **275,192** &nbsp;&nbsp; folks: **62,933**  &nbsp;&nbsp; `3,706 stars this week`
+
+1. [horizon-rust / horizon](https://github.com/horizon-rust/horizon)
+    - Minecraft 26.3 rewritten in Rust.
+    - language: **Rust** &nbsp;&nbsp; stars: **15,566** &nbsp;&nbsp; folks: **2,619**  &nbsp;&nbsp; `3,324 stars this week`
+
+1. [fastrepl / anarlog](https://github.com/fastrepl/anarlog)
+    - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+    - language: **Rust** &nbsp;&nbsp; stars: **12,459** &nbsp;&nbsp; folks: **967**  &nbsp;&nbsp; `1,326 stars this week`
 
 
 ## 近一月热门仓库
 
 1. [BaaRai / ARTEX](https://github.com/BaaRai/ARTEX)
     - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-    - language: **Go** &nbsp;&nbsp; stars: **47,643** &nbsp;&nbsp; folks: **17,184**  &nbsp;&nbsp; `36,442 stars this month`
-
-1. [elementalsouls / Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-    - A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    - language: **Python** &nbsp;&nbsp; stars: **39,917** &nbsp;&nbsp; folks: **3,669**  &nbsp;&nbsp; `28,307 stars this month`
+    - language: **Go** &nbsp;&nbsp; stars: **48,672** &nbsp;&nbsp; folks: **17,537**  &nbsp;&nbsp; `34,850 stars this month`
 
 1. [openai / plugins](https://github.com/openai/plugins)
     - OpenAI Plugins
-    - language: **JavaScript** &nbsp;&nbsp; stars: **12,431** &nbsp;&nbsp; folks: **1,458**  &nbsp;&nbsp; `4,307 stars this month`
+    - language: **JavaScript** &nbsp;&nbsp; stars: **12,609** &nbsp;&nbsp; folks: **1,476**  &nbsp;&nbsp; `4,445 stars this month`
 
-1. [mvanhorn / last30days-skill](https://github.com/mvanhorn/last30days-skill)
-    - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    - language: **Python** &nbsp;&nbsp; stars: **86,160** &nbsp;&nbsp; folks: **7,818**  &nbsp;&nbsp; `15,712 stars this month`
-
-1. [stablyai / orca](https://github.com/stablyai/orca)
-    - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **198,741** &nbsp;&nbsp; folks: **12,864**  &nbsp;&nbsp; `67,271 stars this month`
+1. [elementalsouls / Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+    - A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+    - language: **Python** &nbsp;&nbsp; stars: **40,158** &nbsp;&nbsp; folks: **3,500**  &nbsp;&nbsp; `26,947 stars this month`
 
 1. [p-e-w / heretic](https://github.com/p-e-w/heretic)
     - Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    - language: **Python** &nbsp;&nbsp; stars: **48,788** &nbsp;&nbsp; folks: **10,742**  &nbsp;&nbsp; `6,031 stars this month`
+    - language: **Python** &nbsp;&nbsp; stars: **49,454** &nbsp;&nbsp; folks: **11,081**  &nbsp;&nbsp; `6,220 stars this month`
+
+1. [mvanhorn / last30days-skill](https://github.com/mvanhorn/last30days-skill)
+    - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    - language: **Python** &nbsp;&nbsp; stars: **86,475** &nbsp;&nbsp; folks: **7,692**  &nbsp;&nbsp; `15,273 stars this month`
+
+1. [stablyai / orca](https://github.com/stablyai/orca)
+    - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+    - language: **TypeScript** &nbsp;&nbsp; stars: **201,863** &nbsp;&nbsp; folks: **13,090**  &nbsp;&nbsp; `68,391 stars this month`
 
 1. [pingdotgg / t3code](https://github.com/pingdotgg/t3code)
     - The best way to control Claude Code, Codex and more from any computer or phone
-    - language: **TypeScript** &nbsp;&nbsp; stars: **106,608** &nbsp;&nbsp; folks: **17,799**  &nbsp;&nbsp; `40,427 stars this month`
-
-1. [HKUDS / CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-    - "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-    - language: **Python** &nbsp;&nbsp; stars: **74,968** &nbsp;&nbsp; folks: **6,882**  &nbsp;&nbsp; `14,808 stars this month`
-
-1. [cursor / plugins](https://github.com/cursor/plugins)
-    - Cursor plugin specification and official plugins
-    - language: **TypeScript** &nbsp;&nbsp; stars: **26,652** &nbsp;&nbsp; folks: **3,049**  &nbsp;&nbsp; `9,069 stars this month`
-
-1. [google-labs-code / stitch-skills](https://github.com/google-labs-code/stitch-skills)
-    - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    - language: **TypeScript** &nbsp;&nbsp; stars: **18,568** &nbsp;&nbsp; folks: **1,812**  &nbsp;&nbsp; `8,057 stars this month`
+    - language: **TypeScript** &nbsp;&nbsp; stars: **107,662** &nbsp;&nbsp; folks: **17,935**  &nbsp;&nbsp; `40,056 stars this month`
 
 1. [VoltAgent / awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
     - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    - language: **无** &nbsp;&nbsp; stars: **143,285** &nbsp;&nbsp; folks: **15,435**  &nbsp;&nbsp; `14,999 stars this month`
+    - language: **无** &nbsp;&nbsp; stars: **143,774** &nbsp;&nbsp; folks: **15,461**  &nbsp;&nbsp; `15,222 stars this month`
+
+1. [HKUDS / CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+    - "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+    - language: **Python** &nbsp;&nbsp; stars: **75,173** &nbsp;&nbsp; folks: **6,789**  &nbsp;&nbsp; `14,224 stars this month`
+
+1. [cursor / plugins](https://github.com/cursor/plugins)
+    - Cursor plugin specification and official plugins
+    - language: **TypeScript** &nbsp;&nbsp; stars: **26,906** &nbsp;&nbsp; folks: **2,931**  &nbsp;&nbsp; `8,997 stars this month`
+
+1. [google-labs-code / stitch-skills](https://github.com/google-labs-code/stitch-skills)
+    - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+    - language: **TypeScript** &nbsp;&nbsp; stars: **18,651** &nbsp;&nbsp; folks: **1,658**  &nbsp;&nbsp; `7,815 stars this month`
 
 1. [mksglu / context-mode](https://github.com/mksglu/context-mode)
     - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-    - language: **JavaScript** &nbsp;&nbsp; stars: **43,208** &nbsp;&nbsp; folks: **2,843**  &nbsp;&nbsp; `8,666 stars this month`
+    - language: **JavaScript** &nbsp;&nbsp; stars: **43,656** &nbsp;&nbsp; folks: **2,878**  &nbsp;&nbsp; `8,968 stars this month`
+
+1. [lemomo-ai / lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+    - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+    - language: **JavaScript** &nbsp;&nbsp; stars: **31,642** &nbsp;&nbsp; folks: **4,239**  &nbsp;&nbsp; `12,331 stars this month`
 
 1. [anthropics / skills](https://github.com/anthropics/skills)
     - Public repository for Agent Skills
-    - language: **Python** &nbsp;&nbsp; stars: **210,220** &nbsp;&nbsp; folks: **24,598**  &nbsp;&nbsp; `12,795 stars this month`
+    - language: **Python** &nbsp;&nbsp; stars: **210,545** &nbsp;&nbsp; folks: **24,587**  &nbsp;&nbsp; `12,753 stars this month`
+
+1. [MengTo / Skills](https://github.com/MengTo/Skills)
+    - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+    - language: **HTML** &nbsp;&nbsp; stars: **12,294** &nbsp;&nbsp; folks: **1,351**  &nbsp;&nbsp; `3,700 stars this month`
 
 1. [obra / superpowers](https://github.com/obra/superpowers)
     - An agentic skills framework & software development methodology that works.
-    - language: **Shell** &nbsp;&nbsp; stars: **341,304** &nbsp;&nbsp; folks: **30,362**  &nbsp;&nbsp; `21,910 stars this month`
-
-1. [MengTo / Skills](https://github.com/MengTo/Skills)
-    - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
-    - language: **HTML** &nbsp;&nbsp; stars: **11,637** &nbsp;&nbsp; folks: **1,293**  &nbsp;&nbsp; `3,233 stars this month`
+    - language: **Shell** &nbsp;&nbsp; stars: **341,800** &nbsp;&nbsp; folks: **30,289**  &nbsp;&nbsp; `21,489 stars this month`
 
 1. [LadybirdBrowser / ladybird](https://github.com/LadybirdBrowser/ladybird)
     - Truly independent web browser
-    - language: **Rust** &nbsp;&nbsp; stars: **72,469** &nbsp;&nbsp; folks: **3,497**  &nbsp;&nbsp; `5,425 stars this month`
+    - language: **Rust** &nbsp;&nbsp; stars: **72,587** &nbsp;&nbsp; folks: **3,499**  &nbsp;&nbsp; `5,531 stars this month`
 
 1. [kajisho5 / ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
     - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    - language: **Python** &nbsp;&nbsp; stars: **18,116** &nbsp;&nbsp; folks: **1,377**  &nbsp;&nbsp; `9,770 stars this month`
+    - language: **Python** &nbsp;&nbsp; stars: **18,374** &nbsp;&nbsp; folks: **1,382**  &nbsp;&nbsp; `9,511 stars this month`
 
 
 ## 历史归档
